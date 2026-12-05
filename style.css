@@ -413,3 +413,18 @@ footer {
     background: #38bdf8;
     color: #08111f;
       }
+/* Professional Card Animations */
+
+.skill-card,
+.project-card {
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
