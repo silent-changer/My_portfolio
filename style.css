@@ -398,4 +398,18 @@ footer {
     transform: translateY(-4px);
        }
 
-   
+   .github-link {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.github-link:hover {
+    background: #38bdf8;
+    color: #08111f;
+      }
