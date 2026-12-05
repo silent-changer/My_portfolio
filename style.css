@@ -428,3 +428,36 @@ footer {
     border-color: #38bdf8;
     box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
 }
+/* Animated Hero Background */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(56, 189, 248, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #080f20,
+            #0d1b35,
+            #080f20
+        );
+
+    background-size: 200% 200%;
+    animation: blueGlow 8s ease infinite;
+}
+
+@keyframes blueGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+       }
