@@ -378,4 +378,24 @@ footer {
     transition: 0.3s ease;
        }
    
+/* GitHub Profile Button */
+
+.social-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.social-link:hover {
+    background: #38bdf8;
+    color: #081225;
+    transform: translateY(-4px);
+       }
+
    
