@@ -333,3 +333,29 @@ footer {
         transition: none;
     }
    }
+
+/* Project links */
+
+.project-link {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+.coming-soon {
+    display: inline-block;
+    color: #94a3b8;
+    background: #1e293b;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+       }
+   
