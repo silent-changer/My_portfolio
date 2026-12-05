@@ -1,14 +1,45 @@
-// Welcome message
-console.log("Welcome to my developer portfolio!");
 
-// Get the current year automatically
-const year = new Date().getFullYear();
+// SILENT CHANGER PORTFOLIO
+// JavaScript interactions
 
-// Display the year in the footer
-document.querySelector("footer p").textContent =
-    `© ${year} My Developer Portfolio`;
+document.addEventListener("DOMContentLoaded", function () {
 
-// Welcome interaction
-function welcomeUser() {
-    alert("Welcome to my portfolio! Thanks for visiting.");
-}
+    console.log("Silent Changer Portfolio is running!");
+
+    // Select website sections and cards
+    const revealElements = document.querySelectorAll(
+        ".section, .skill-card, .project-card"
+    );
+
+    // Add animation class
+    revealElements.forEach(function (element) {
+        element.classList.add("reveal");
+    });
+
+    // Create animation observer
+    const observer = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+    // Observe each element
+    revealElements.forEach(function (element) {
+        observer.observe(element);
+    });
+
+});
