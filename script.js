@@ -6,6 +6,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     console.log("Silent Changer Portfolio is running!");
 
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
+    
+
+
+
+    
+
     // Select website sections and cards
     const revealElements = document.querySelectorAll(
         ".section, .skill-card, .project-card"
