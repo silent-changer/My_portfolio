@@ -46,11 +46,20 @@ if (yearElement) {
         {
             threshold: 0.15
         }
-    );
+// Mobile Navigation Menu
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
 
-    // Observe each element
-    revealElements.forEach(function (element) {
-        observer.observe(element);
-    });
+    if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", function () {
+            navLinks.classList.toggle("active");
+        });
 
+        navLinks.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("active");
+            });
+        });
+    }
 });
