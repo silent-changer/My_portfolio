@@ -461,3 +461,19 @@ footer {
         background-position: 0% 50%;
     }
        }
+
+/* CV Section */
+
+.cv-section {
+    text-align: center;
+    background: #0b1428;
+}
+
+.cv-section p:not(.section-label) {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.cv-section .btn {
+    display: inline-block;
+}
