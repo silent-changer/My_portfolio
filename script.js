@@ -1,53 +1,39 @@
-
 // SILENT CHANGER PORTFOLIO
-// JavaScript interactions
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Silent Changer Portfolio is running!");
+    // Current year
+    const yearElement = document.getElementById("year");
 
-const yearElement = document.getElementById("year");
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
 
-if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-}
-    
-
-
-
-    
-
-    // Select website sections and cards
+    // Scroll reveal animations
     const revealElements = document.querySelectorAll(
         ".section, .skill-card, .project-card"
     );
 
-    // Add animation class
-    revealElements.forEach(function (element) {
-        element.classList.add("reveal");
-    });
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+            function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("reveal", "visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.15 }
+        );
 
-    // Create animation observer
-    const observer = new IntersectionObserver(
-        function (entries) {
+        revealElements.forEach(function (element) {
+            element.classList.add("reveal");
+            observer.observe(element);
+        });
+    }
 
-            entries.forEach(function (entry) {
-
-                if (entry.isIntersecting) {
-
-                    entry.target.classList.add("visible");
-
-                    observer.unobserve(entry.target);
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.15
-        }
-// Mobile Navigation Menu
-document.addEventListener("DOMContentLoaded", function () {
+    // Mobile navigation
     const menuToggle = document.getElementById("menu-toggle");
     const navLinks = document.getElementById("nav-links");
 
@@ -62,4 +48,5 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         });
     }
+
 });
